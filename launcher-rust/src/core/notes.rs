@@ -188,7 +188,7 @@ mod tests {
         let body = fetch_body("3.2.1").expect("the 3.2.1 release text");
         assert!(body.len() > 1000, "{} bytes", body.len());
         let png = fetch_image(
-            "https://raw.githubusercontent.com/FelipePrado0/SpartanPort/main/launcher-rust/assets/spartanport-logo.png",
+            "https://raw.githubusercontent.com/yoyoadanDev/Chaos-Launcher/main/launcher-rust/assets/spartanport-logo.png",
         )
         .expect("a picture");
         assert!(::image::load_from_memory(&png).is_ok());

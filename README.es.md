@@ -1,6 +1,6 @@
 <p align="center">
   <img src="packaging/icon/monogram.png" alt="SP" width="160"><br>
-  <img src="docs/images/spartanport-logo.png" alt="SpartanPort" width="600">
+  <img src="docs/images/spartanport-logo.png" alt="Chaos Launcher" width="600">
 </p>
 
 # Chaos Launcher

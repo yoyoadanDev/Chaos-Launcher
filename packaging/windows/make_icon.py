@@ -1,4 +1,4 @@
-"""Makes the port's icon (the SP monogram, packaging/icon/monogram.png) as .ico and .png. Needs Pillow.
+"""Makes the port's icon (the Chaos monogram mark, packaging/icon/monogram.png) as .ico and .png. Needs Pillow.
 usage: make_icon.py launcher/spartanport.ico launcher/spartanport.png"""
 import sys
 from pathlib import Path
